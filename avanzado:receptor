@@ -1,0 +1,12 @@
+from microbit import *
+import radio
+import music
+
+radio.on()
+radio.config(group=1)
+
+while True:
+    mensaje = radio.receive()
+    
+    if mensaje:
+        music.play(mensaje)
